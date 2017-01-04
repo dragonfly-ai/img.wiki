@@ -1,1 +1,1 @@
-<a href="http://dragonfly.ai/docs/scaladoc/img/ai/dragonfly/img/index.html">Scala Documentation</a>
+<a href="http://dragonfly.ai/doc/img/2.12/0.1/ai/dragonfly/img/index.html">Scala Documentation</a>
